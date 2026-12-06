@@ -1,0 +1,6 @@
+﻿sample_order,cover_image,relative_path,sampling_seed
+1,1.pgm,1.pgm,42
+2,10.pgm,10.pgm,42
+3,100.pgm,100.pgm,42
+4,1000.pgm,1000.pgm,42
+5,10000.pgm,10000.pgm,42

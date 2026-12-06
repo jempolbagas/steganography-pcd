@@ -1,0 +1,4 @@
+﻿method,cover_width,cover_height,capacity_bits,capacity_bpp,max_square_secret_side_8bit
+LSB_Replacement,512,512,262144,1.0,181
+LSB_Matching,512,512,262144,1.0,181
+Local_Variance_Adaptive,512,512,130050,0.49610137939453125,127
