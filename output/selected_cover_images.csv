@@ -1,6 +1,11 @@
 ﻿sample_order,cover_image,relative_path,sampling_seed
-1,1.pgm,1.pgm,42
-2,10.pgm,10.pgm,42
-3,100.pgm,100.pgm,42
-4,1000.pgm,1000.pgm,42
-5,10000.pgm,10000.pgm,42
+1,1366.pgm,1366.pgm,42
+2,228.pgm,228.pgm,42
+3,2509.pgm,2509.pgm,42
+4,264.pgm,264.pgm,42
+5,3055.pgm,3055.pgm,42
+6,429.pgm,429.pgm,42
+7,4609.pgm,4609.pgm,42
+8,5053.pgm,5053.pgm,42
+9,904.pgm,904.pgm,42
+10,9705.pgm,9705.pgm,42

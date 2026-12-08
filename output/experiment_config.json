@@ -1,12 +1,12 @@
 {
-  "dataset_folder": "dataset/BOSSBase",
-  "secret_image_source": "secret img/cameraman.tif",
+  "dataset_folder": "dataset\\BOSSbase",
+  "secret_image_source": "secret img\\cameraman.tif",
   "expected_cover_shape_height_width": [
     512,
     512
   ],
-  "number_of_available_cover_images": 5,
-  "number_of_selected_cover_images": 5,
+  "number_of_available_cover_images": 10000,
+  "number_of_selected_cover_images": 10,
   "max_images_argument": 10,
   "sampling_method": "random sample without replacement; selected paths sorted for processing",
   "sampling_seed": 42,
@@ -19,6 +19,6 @@
   "secret_representation": "8-bit grayscale",
   "payload_format": "32-bit header (16-bit height + 16-bit width) followed by raw 8-bit grayscale pixels",
   "number_of_methods": 3,
-  "number_of_embedding_trials": 60,
+  "number_of_embedding_trials": 120,
   "adaptive_method_note": "Hadar-style adaptation in this implementation: stride-2 candidate grid; eight-neighbor arithmetic mean; unnormalized sum of squared deviations; six score intervals mapped to six pairs among bit positions 1..4. This is not claimed to be an exact reproduction of every detail of the paper."
 }
